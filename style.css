@@ -1,0 +1,151 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+  background: white;
+  display: flex;
+  justify-content: center;
+}
+.self {
+  border: 1px solid gray;
+  padding: 10px;
+  margin-top:50px ;
+}
+.container {
+  width: 400px;
+}
+.box {
+  border: 2px solid #ddd;
+  padding: 15px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+.box.active {
+  border-color: pink;
+  box-shadow: 0 4px 12px rgba(255, 0, 93, 0.15);
+}
+.box-header {
+  display: block;
+  cursor: pointer;
+}
+.box input[type="radio"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+}
+.title {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+.badge {
+  position: absolute;
+  top: -10px; /* move above border */
+  right: 10px; /* right aligned */
+  background: pink;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+.title-unit {
+  display: flex;
+  gap: 15px;
+}
+.unit-count {
+  font-weight: bold;
+}
+.unit-count {
+  font-weight: bold;
+}
+.discount {
+  font-size: 12px;
+  padding: 3px 6px;
+  border-radius: 5px;
+  /* background: rgb(238, 145, 145); */
+}
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+.old-price {
+  font-size: 13px;
+  color: #bbb;
+  text-decoration: line-through;
+}
+.op{
+  margin-top: 15px;
+
+}
+.subtext {
+  font-size: 13px;
+  margin-top: 4px;
+  color: #444;
+}
+.expended {
+  margin-top: 15px;
+  display: none;
+  animation: fadeIn 0.3s ease;
+}
+.red {
+  background: rgb(236, 100, 58);
+}
+.pink {
+  background: rgb(250, 108, 134);
+}
+.green {
+  background: rgb(234, 178, 25);
+}
+.box.active .expended {
+  display: block;
+}
+.options {
+  display: grid;
+  grid-template-columns: 20px 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+select {
+  padding: 5px;
+  border: 1px solid #ccc;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.total-box {
+  font-size: 18px;
+  font-weight: bold;
+}
+.total-final {
+  margin: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.deliveytext {
+  color: red;
+}
+.btn {
+  width: 100%;
+  padding: 10px;
+  background: rgb(205, 42, 42);
+  color: white;
+  /* font-weight: bold; */
+  font-size: 18px;
+  border-radius: 5px;
+}
+.btn span {
+  font-weight: bold;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 21px;
+}
